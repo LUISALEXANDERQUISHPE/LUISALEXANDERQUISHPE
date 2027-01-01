@@ -199,7 +199,18 @@ Abre un año y mira cómo la nave hace explotar cada día con actividad mientras
 
 <!-- NAVE:INICIO (lo rellena .github/workflows/nave.yml; no edites a mano) -->
 <details open>
-  <summary><b>2026</b> · 115 contribuciones (en curso)</summary>
+  <summary><b>2027</b> · 0 contribuciones (en curso)</summary>
+  <p align="center">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/LUISALEXANDERQUISHPE/LUISALEXANDERQUISHPE/output/nave-2027-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/LUISALEXANDERQUISHPE/LUISALEXANDERQUISHPE/output/nave-2027.svg" />
+      <img alt="Nave destruyendo mis contribuciones de 2027" src="https://raw.githubusercontent.com/LUISALEXANDERQUISHPE/LUISALEXANDERQUISHPE/output/nave-2027-dark.svg" width="100%" />
+    </picture>
+  </p>
+</details>
+
+<details>
+  <summary><b>2026</b> · 115 contribuciones</summary>
   <p align="center">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/LUISALEXANDERQUISHPE/LUISALEXANDERQUISHPE/output/nave-2026-dark.svg" />
